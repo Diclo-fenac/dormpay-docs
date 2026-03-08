@@ -1,0 +1,30 @@
+{
+  "title": "DormPay Documentation",
+  "description": "Complete technical documentation for DormPay platform",
+  "author": "DormPay Team",
+  "language": "en",
+  "gitbook": "3.2.3",
+  "structure": {
+    "readme": "README.md",
+    "summary": "SUMMARY.md"
+  },
+  "plugins": [
+    "search",
+    "code",
+    "prism",
+    "-highlight",
+    "github",
+    "anchorjs",
+    "edit-link",
+    "copy-code-button"
+  ],
+  "pluginsConfig": {
+    "github": {
+      "url": "https://github.com/yourusername/dormpay"
+    },
+    "edit-link": {
+      "base": "https://github.com/yourusername/dormpay/edit/main/docs",
+      "label": "Edit This Page"
+    }
+  }
+}
